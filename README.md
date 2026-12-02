@@ -83,6 +83,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 
 - [HexGL](https://hexgl.bkcore.com/) - Futuristic HTML5 racing game with WebGL graphics.
 - [Particle Clicker](https://cern.ch/particle-clicker) - Addictive incremental game that teaches particle physics.
+- [Lemur Blocks](https://lemurblocks.heylogram.com/) - Pixel-art climbing game where a lemur climbs through 33 zones from the forest to the summit, mining blocks, crafting gear and flying between planets.
 
 ### RPG
 
