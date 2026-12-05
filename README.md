@@ -83,6 +83,8 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 
 - [HexGL](https://hexgl.bkcore.com/) - Futuristic HTML5 racing game with WebGL graphics.
 - [Particle Clicker](https://cern.ch/particle-clicker) - Addictive incremental game that teaches particle physics.
+- [WIGGLE WARS](https://subradar.manaforgelab.com/games/blastworms/) - Turn-based 2D destructible-terrain artillery duel with wind physics, multiple weapons, and AI opponents.
+- [VOID SLASH](https://subradar.manaforgelab.com/games/voidslash/) - Neon cyberpunk 2D blade-slicer arcade game with slow-motion wave combos and hazard dodging.
 
 ### RPG
 
