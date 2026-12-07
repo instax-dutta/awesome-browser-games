@@ -53,6 +53,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [AdVenture Capitalist](https://www.kongregate.com/games/hyperhippogames/adventure-capitalist) - Lemonade stand to space empire. Highly polished.
 
 ### Hidden Gems & Community Favorites
+- [A Dark Cave](https://a-dark-cave.com) - Dark, mostly text-based survival incremental: light a fire, build a village, and explore the cave below.
 
 - [Idling to Rule the Gods](https://www.kongregate.com/games/tukkun/idling-to-rule-the-gods) - Gods, rebirths, huge content library.
 - [Candy Box](https://candybox2.github.io/candybox/) - The original. Play this first, then Candy Box 2.
