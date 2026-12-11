@@ -83,6 +83,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 
 - [HexGL](https://hexgl.bkcore.com/) - Futuristic HTML5 racing game with WebGL graphics.
 - [Particle Clicker](https://cern.ch/particle-clicker) - Addictive incremental game that teaches particle physics.
+- [Lamplight](https://engincanklmci.github.io/lamplight/) - One-button arcade game where a flare circles a ring of lamps and you press to light each primed one, built as a single HTML file with no assets or dependencies. Made with AI assistance for the AI Browser Game Jam.
 
 ### RPG
 
