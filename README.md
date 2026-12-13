@@ -72,6 +72,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [0h h1](https://0hh1.com/) - Lovely little logic puzzle by Q42.
 - [0h h0](https://0hn0.com/) - Companion puzzle game to 0h h1.
 - [A Dark Room](http://adarkroom.doublespeakgames.com/) - Minimalist text adventure that evolves into something much bigger.
+- [Daily360.io](https://daily360.io/) - Free daily blind-wager trivia game (lock 10–80 point chips across 8 rounds for 360 max) with Unlimited mode, 20 category drills, and zero-login 1v1 seed duels.
 
 ### Strategy
 
