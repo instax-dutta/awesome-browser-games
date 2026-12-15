@@ -72,6 +72,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [0h h1](https://0hh1.com/) - Lovely little logic puzzle by Q42.
 - [0h h0](https://0hn0.com/) - Companion puzzle game to 0h h1.
 - [A Dark Room](http://adarkroom.doublespeakgames.com/) - Minimalist text adventure that evolves into something much bigger.
+- [Krillion Sports](https://krillionsports.com/) - Daily and unlimited 7-question rare-answer sports trivia across nine leagues (NBA, NFL, Soccer, MLB, NHL, Tennis, Olympics, Basketball, and Rugby) with a 350-prompt Rarity Explorer and 1v1 challenge links.
 
 ### Strategy
 
