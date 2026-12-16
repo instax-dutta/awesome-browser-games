@@ -72,6 +72,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [0h h1](https://0hh1.com/) - Lovely little logic puzzle by Q42.
 - [0h h0](https://0hn0.com/) - Companion puzzle game to 0h h1.
 - [A Dark Room](http://adarkroom.doublespeakgames.com/) - Minimalist text adventure that evolves into something much bigger.
+- [Minellions](https://minellions.com/) - Free 7-language Minecraft 1.21.4 rare-answer trivia and 1v1 dig duel game with Daily Global Rank, Unlimited/Endless modes, 6 category channels, and a 968-entity Rarity Codex.
 
 ### Strategy
 
