@@ -78,6 +78,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [Freeciv-web](https://www.freecivweb.org/) - Turn-based strategy game, Civilization clone for the browser.
 - [An efficient micro](https://github.com/hughsk/ludum-dare-27) - Small but speedy arcade shooter.
 - [Last Colony](https://www.adityaravishankar.com/projects/games/lastcolony/) - RTS game with single-player campaign and multiplayer.
+- [QB Dimes](https://qbdimes.com/) - Free browser NFL quarterback coverage-reading and football strategy game with Daily 5 snaps, 320-play Unlimited Practice, Anti-Blitz Drills, Teach Tape film replay, and 1v1 challenge links.
 
 ### Arcade
 
