@@ -98,6 +98,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [IncrementalDB](https://www.incrementaldb.com/) - Searchable game database.
 - [Galaxy Click](https://galaxy.click/) - Platform hosting hundreds of browser incrementals.
 - [CrazyGames (Incremental tag)](https://www.crazygames.com/t/incremental) - Filtered catalog.
+- [DleCentral](https://dlecentral.com/) - Curated directory of 100+ daily dle and browser puzzle games across word, math, geography, trivia, history, music, and logic categories.
 - [Awesome Games on GitHub](https://github.com/leereilly/games) - Open source games on GitHub (archived but extensive).
 - [Awesome PICO-8](https://github.com/pico-8/awesome-PICO-8) - Fantasy console games (many playable in browser).
 
