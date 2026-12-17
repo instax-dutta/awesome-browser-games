@@ -78,6 +78,8 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [Freeciv-web](https://www.freecivweb.org/) - Turn-based strategy game, Civilization clone for the browser.
 - [An efficient micro](https://github.com/hughsk/ludum-dare-27) - Small but speedy arcade shooter.
 - [Last Colony](https://www.adityaravishankar.com/projects/games/lastcolony/) - RTS game with single-player campaign and multiplayer.
+- [Atom Reaction](https://atomreaction.in/) - Chain-reaction board game with online rooms, bots and spectators.
+- [Dice Chess](https://dicechess.silentkillerop.me/) - Chess variant where dice pick your piece. Play online or against an engine.
 
 ### Arcade
 
