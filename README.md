@@ -83,6 +83,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 
 - [HexGL](https://hexgl.bkcore.com/) - Futuristic HTML5 racing game with WebGL graphics.
 - [Particle Clicker](https://cern.ch/particle-clicker) - Addictive incremental game that teaches particle physics.
+- [Mothlight: Lantern Leap](https://mothlight.marginnotes.me/) - One-tap arcade game where a moth leaps from lantern to lantern through the dark.
 
 ### RPG
 
