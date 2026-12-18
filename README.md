@@ -100,6 +100,8 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [CrazyGames (Incremental tag)](https://www.crazygames.com/t/incremental) - Filtered catalog.
 - [Awesome Games on GitHub](https://github.com/leereilly/games) - Open source games on GitHub (archived but extensive).
 - [Awesome PICO-8](https://github.com/pico-8/awesome-PICO-8) - Fantasy console games (many playable in browser).
+- [Minecraft Online Free](https://minecraft-online.net) - Browser-based WebGL Eaglercraft portal supporting 1.5.2, 1.8.8, and 1.12.2 builds without downloads.
+- [PikaMiniGames](https://www.pikaminigames.com/) - Curated catalog of free instant-play HTML5 and WebGL arcade, puzzle, and casual mini-games.
 
 ## Contributing
 
