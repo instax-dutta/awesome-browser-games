@@ -67,6 +67,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 
 ### Puzzle
 
+- [Goalillion](https://goalillion.com/) - Free daily soccer and football rare-answer trivia game with 7 timed prompts, unlimited archive, 1v1 duels, and 5 languages.
 - [Meccha Chameleon](https://mecchachameleon.art/) - Browser-playable hide-and-seek camo game with painting, map, and new-player helpers.
 - [2048](https://gabrielecirulli.github.io/2048/) - Sliding number puzzle game. Addictive and elegant.
 - [0h h1](https://0hh1.com/) - Lovely little logic puzzle by Q42.
