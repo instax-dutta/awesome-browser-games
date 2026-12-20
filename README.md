@@ -72,6 +72,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [0h h1](https://0hh1.com/) - Lovely little logic puzzle by Q42.
 - [0h h0](https://0hn0.com/) - Companion puzzle game to 0h h1.
 - [A Dark Room](http://adarkroom.doublespeakgames.com/) - Minimalist text adventure that evolves into something much bigger.
+- [CrowdGuess](https://minigamedaily.com/) - Free daily & 1,004-prompt endless consensus survey browser game with 20s rounds, 2x Confidence Bet sky ascent (0m-6,000m), and async 2-player Mind Meld.
 
 ### Strategy
 
