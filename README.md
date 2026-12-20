@@ -62,6 +62,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [Pulse](https://vibearcade.com/pulse) - Short-session prestige loops with 20-40 minute runs.
 - [Birb](https://galaxy.click/play/667) - Incremental about a birb. Actively updated, community-driven.
 - [Pachinkremental](https://poochyexe.github.io/pachinkremental/pachinkremental.html) - Short pachinko-themed incremental game.
+- [dagen life](https://dagen.life/) - Cozy browser idle creature game where equipped organs physically reshape her live body, with built-in reed fishing and dual-fin pinball.
 
 ## Other Browser Game Genres
 
