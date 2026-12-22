@@ -59,6 +59,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [Progress Knight](https://progressknight.github.io/) - Reincarnation-based progression system.
 - [Prestige Tree](https://jacorb90.me/) - Tree-based prestige unlocking. A meta-game about the genre itself.
 - [Kraft Idle](https://idle-js-games.github.io/Kraft-game-clicker/) - Crafting chains that evolve into automation.
+- [Factoridle](https://factorio-idle.nfts1013.workers.dev/) - Free browser-based factory automation idle game with mining, smelting, belts, power, research, rocket launches, co-op parties, and offline progress (guest play up to 1 hour).
 - [Pulse](https://vibearcade.com/pulse) - Short-session prestige loops with 20-40 minute runs.
 - [Birb](https://galaxy.click/play/667) - Incremental about a birb. Actively updated, community-driven.
 - [Pachinkremental](https://poochyexe.github.io/pachinkremental/pachinkremental.html) - Short pachinko-themed incremental game.
