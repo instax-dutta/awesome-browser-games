@@ -90,6 +90,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [BrowserQuest](https://browserquest.mozilla.org/) - HTML5 and JavaScript multiplayer game experiment from Mozilla.
 - [Diablo JS](https://mitallast.github.io/diablo-js/) - Isometric minimal-code style game at HTML5 canvas.
 - [Veilbound](https://veilbound.gg) - Free 3D WebGL MMORPG with nine classes, dungeons, guilds, and PvP duels.
+- [Wonderlings](https://i18n.koudaiclick.com/) - Catch pixel creatures with aimed throws and field the original alongside its evolved forms in a free idle RPG.
 
 ## Where to Find More
 
