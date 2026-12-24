@@ -83,6 +83,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 
 - [HexGL](https://hexgl.bkcore.com/) - Futuristic HTML5 racing game with WebGL graphics.
 - [Particle Clicker](https://cern.ch/particle-clicker) - Addictive incremental game that teaches particle physics.
+- [Fath al-Sham](https://fath-al-sham.onrender.com/) - 2D side-scrolling story game about the Syrian revolution, in Arabic and English.
 
 ### RPG
 
