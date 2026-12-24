@@ -61,6 +61,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [Kraft Idle](https://idle-js-games.github.io/Kraft-game-clicker/) - Crafting chains that evolve into automation.
 - [Pulse](https://vibearcade.com/pulse) - Short-session prestige loops with 20-40 minute runs.
 - [Birb](https://galaxy.click/play/667) - Incremental about a birb. Actively updated, community-driven.
+- [Card Evolution Game](https://cardevolutiongame.com/) - Cosmic idle card pack opener and 10-stage evolution TCG with 122 original species, 94 crafting recipes, 488 Codex entries, server-verified daily trials, zero pay-to-win packs, and Text-Only Mode (guides public; free account required to play).
 - [Pachinkremental](https://poochyexe.github.io/pachinkremental/pachinkremental.html) - Short pachinko-themed incremental game.
 
 ## Other Browser Game Genres
