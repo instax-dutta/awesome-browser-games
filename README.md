@@ -100,6 +100,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [CrazyGames (Incremental tag)](https://www.crazygames.com/t/incremental) - Filtered catalog.
 - [Awesome Games on GitHub](https://github.com/leereilly/games) - Open source games on GitHub (archived but extensive).
 - [Awesome PICO-8](https://github.com/pico-8/awesome-PICO-8) - Fantasy console games (many playable in browser).
+- [3650.fun](https://3650.fun/?utm_source=github&utm_medium=awesome_browser_games) - Collection of 39+ ultra-lightweight (~35 KB) zero-download HTML5 puzzle, strategy, arcade, and board games in 50 languages with no interstitial ads.
 
 ## Contributing
 
