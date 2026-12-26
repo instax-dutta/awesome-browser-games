@@ -83,6 +83,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 
 - [HexGL](https://hexgl.bkcore.com/) - Futuristic HTML5 racing game with WebGL graphics.
 - [Particle Clicker](https://cern.ch/particle-clicker) - Addictive incremental game that teaches particle physics.
+- [VOIDTALON](https://voidtalon.huutran.dev) - Free 3D WebGL aerial dogfight arcade game built with Three.js playable in desktop and mobile browsers.
 
 ### RPG
 
