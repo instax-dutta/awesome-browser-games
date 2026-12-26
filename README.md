@@ -83,6 +83,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 
 - [HexGL](https://hexgl.bkcore.com/) - Futuristic HTML5 racing game with WebGL graphics.
 - [Particle Clicker](https://cern.ch/particle-clicker) - Addictive incremental game that teaches particle physics.
+- [Key Clash](https://speedtypers.com/games/key-clash) - Type words to throw punches and chain hits into combos in a boxing match.
 
 ### RPG
 
