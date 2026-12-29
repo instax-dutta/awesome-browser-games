@@ -82,6 +82,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 ### Arcade
 
 - [HexGL](https://hexgl.bkcore.com/) - Futuristic HTML5 racing game with WebGL graphics.
+- [Immersive Workout](https://immersiveworkout.app/) - Play 16 camera-controlled arcade games in your browser. Google sign-in required. Three free rounds, then a subscription.
 - [Particle Clicker](https://cern.ch/particle-clicker) - Addictive incremental game that teaches particle physics.
 
 ### RPG
