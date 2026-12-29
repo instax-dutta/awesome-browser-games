@@ -72,6 +72,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [0h h1](https://0hh1.com/) - Lovely little logic puzzle by Q42.
 - [0h h0](https://0hn0.com/) - Companion puzzle game to 0h h1.
 - [A Dark Room](http://adarkroom.doublespeakgames.com/) - Minimalist text adventure that evolves into something much bigger.
+- [Rungaroo](https://www.rungaroo.com/?utm_source=instax_awesome_browser_games&utm_medium=directory&utm_campaign=rg_b3_1229&utm_content=submission) - Free daily word ladder in the browser: change one letter at a time to get from the start word to the target, and every step must be a real word.
 
 ### Strategy
 
