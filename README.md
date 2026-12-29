@@ -79,6 +79,8 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [An efficient micro](https://github.com/hughsk/ludum-dare-27) - Small but speedy arcade shooter.
 - [Last Colony](https://www.adityaravishankar.com/projects/games/lastcolony/) - RTS game with single-player campaign and multiplayer.
 
+- [Jom Niaga! Pasar Malam Simulator (Malay Guide Portal)](https://jomniaga.app/) - Malaysian 3D night-market stall management browser game by Zulhakimi Zambari with Malay first-night walkthrough, 8-stall price reference, and interactive Ringgit/Sen change-making drills.
+
 ### Arcade
 
 - [HexGL](https://hexgl.bkcore.com/) - Futuristic HTML5 racing game with WebGL graphics.
