@@ -83,6 +83,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 
 - [HexGL](https://hexgl.bkcore.com/) - Futuristic HTML5 racing game with WebGL graphics.
 - [Particle Clicker](https://cern.ch/particle-clicker) - Addictive incremental game that teaches particle physics.
+- [Russia Drive](https://www.russiadrive.com/) - Free 3D driving on real streets of a Siberian town and a Moscow district, with snow, ice, traffic and rooms for friends.
 
 ### RPG
 
