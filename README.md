@@ -83,6 +83,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 
 - [HexGL](https://hexgl.bkcore.com/) - Futuristic HTML5 racing game with WebGL graphics.
 - [Particle Clicker](https://cern.ch/particle-clicker) - Addictive incremental game that teaches particle physics.
+- [Bugs Be Munchin](https://www.mazenzwin.com/play) - A 3D cave FPS in the browser. Fight swarms of bugs with a sword and face the Hive Queen.
 
 ### RPG
 
