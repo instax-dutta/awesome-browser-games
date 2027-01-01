@@ -78,6 +78,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [Freeciv-web](https://www.freecivweb.org/) - Turn-based strategy game, Civilization clone for the browser.
 - [An efficient micro](https://github.com/hughsk/ludum-dare-27) - Small but speedy arcade shooter.
 - [Last Colony](https://www.adityaravishankar.com/projects/games/lastcolony/) - RTS game with single-player campaign and multiplayer.
+- [Rome: War of Empires](https://gameplayzone-dfq.pages.dev/en/games/rome-war-of-empires/) - Free 3D real-time Roman strategy game with 12 campaign provinces (including Egypt), 4 playable civilizations, and 6 collectible heroes.
 
 ### Arcade
 
