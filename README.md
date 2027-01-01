@@ -83,6 +83,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 
 - [HexGL](https://hexgl.bkcore.com/) - Futuristic HTML5 racing game with WebGL graphics.
 - [Particle Clicker](https://cern.ch/particle-clicker) - Addictive incremental game that teaches particle physics.
+- [Tapipop](https://tapipop.com) - Hub of 49 free 15-second HTML5 and 3D browser micro-games in EN/JA/KO/ZH with zero downloads, zero sign-in, daily puzzles, and 1080x1080 share cards.
 
 ### RPG
 
