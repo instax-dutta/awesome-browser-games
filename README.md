@@ -80,7 +80,7 @@ Incremental games with strong narrative, unfolding mechanics, and a satisfying s
 - [Last Colony](https://www.adityaravishankar.com/projects/games/lastcolony/) - RTS game with single-player campaign and multiplayer.
 - [Atom Reaction](https://atomreaction.in/) - Chain-reaction board game with online rooms, bots and spectators.
 - [Dice Chess](https://dicechess.silentkillerop.me/) - Chess variant where dice pick your piece. Play online or against an engine.
-- [Trap Ludo](https://ludo.silentkillerop.me/) - Ludo with snakes, ladders and hidden traps. Play friends by link, on one phone, or bots.
+- [Trap Ludo](https://trapludo.in/) - Ludo with snakes, ladders and hidden traps. Play friends by link, on one phone, or bots.
 - [Ultimate Tic Tac Toe](https://ultimatetictactoe.silentkillerop.me/) - Tic tac toe on nine boards, where your move decides where your opponent plays next.
 
 ### Arcade
